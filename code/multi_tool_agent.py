@@ -299,4 +299,5 @@ User query: {user_query}
 
 Think step by step about what tools you need to use to answer this query. If you need to use a tool, respond with a tool call in the exact format:
 <xai:function_call name="tool_name">
-<parameter name="param1">value1
+<parameter name="param1">value1</parameter>
+</xai:function_call>"""
